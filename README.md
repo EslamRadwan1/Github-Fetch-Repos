@@ -6,13 +6,17 @@ The application provides useful information about each repository, including the
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** Add your live demo link here
+🔗 **Live Website:** https://eslamradwan1.github.io/Github-Fetch-Repos/
 
 ---
 
 ## 📸 Screenshots
 
-Add screenshots of the application here.
+<img width="902" height="324" alt="githubFetchRepos-start" src="https://github.com/user-attachments/assets/2f5a0702-03e7-4fde-8021-6b1e98d953b9" />
+
+<img width="856" height="954" alt="githubFetchRepos-getuser" src="https://github.com/user-attachments/assets/847fad24-a460-4f88-8e58-ff49240d0ab0" />
+
+<img width="861" height="285" alt="githubFetchRepos-userNotFound" src="https://github.com/user-attachments/assets/529dc6b1-a793-46d1-83ec-e679b50e52bf" />
 
 ---
 
